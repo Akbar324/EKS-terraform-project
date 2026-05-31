@@ -19,4 +19,4 @@ cat > .gitignore << 'EOF'
 *.key
 
 # OS files
-.DS_Store
+.DS_Storeaws-auth.json
