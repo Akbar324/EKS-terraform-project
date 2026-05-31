@@ -15,7 +15,7 @@ Deploy a production-ready Amazon EKS cluster using Terraform.
 
 ```bash
 # 1. Clone this repo
-git clone https://github.com/YOUR-USERNAME/eks-terraform-project.git
+git clone https://github.com/Akbar324/eks-terraform-project.git
 cd eks-terraform-project
 
 # 2. Initialize Terraform
