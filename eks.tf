@@ -15,9 +15,9 @@ module "eks" {
     terraweek_nodes = {
       ami_type       = "AL2023_x86_64_STANDARD"
       instance_types = [var.node_instance_type]
-      min_size     = 1
-      max_size     = 2
-      desired_size = var.node_desired_count
+      min_size       = 1
+      max_size       = 2
+      desired_size   = var.node_desired_count
     }
   }
 
